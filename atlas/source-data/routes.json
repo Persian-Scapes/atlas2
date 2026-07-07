@@ -1,0 +1,443 @@
+
+{
+  "id": "route_banoo_house_visit",
+  "route_name_fa": "مسیر بازدید خانه بانو",
+  "route_name_en": "Banoo House Visit Route",
+  "short_description": "A short visit route focused on the main house location of Banoo, where the emotional atmosphere of the film is strongly connected to the architecture, courtyard, staircase, and snowy urban setting.",
+  "estimated_duration": "30 to 45 minutes",
+  "start_point": "Banoo House location",
+  "end_point": "Banoo House location",
+  "transportation_mode": "Walking / Exterior visit",
+  "location_order": [
+    "loc_banoo_tehran_house"
+  ],
+  "suggested_time_per_location": [
+    {
+      "location_id": "loc_banoo_tehran_house",
+      "time": "30 to 45 minutes"
+    }
+  ],
+  "map_route_link": "https://www.google.com/maps/search/?api=1&query=Banoo+film+house+Tehran",
+  "practical_notes": [
+    "This route is designed as a focused visit to one main cinematic location.",
+    "Visitors should mainly observe the exterior, courtyard atmosphere, architectural details, and surrounding urban context.",
+    "The location is important because the house visually represents loneliness, memory, and emotional distance in the film.",
+    "Access may be limited if the building is private, so the safest option is an exterior visit only.",
+    "The best way to document the location is by comparing film stills with current photographs of the same architectural elements."
+  ]
+}
+
+
+{
+  "id": "route_old_tehran_toopkhaneh",
+  "route_name_fa": "مسیر تهران قدیم؛ از توپخانه تا ناصرخسرو",
+  "route_name_en": "Old Tehran Route: From Toopkhaneh to Naser Khosrow",
+  "short_description": "A walking route through the historical heart of Tehran, starting from the former Toopkhaneh Square and continuing toward old streets and nearby historical buildings.",
+  "estimated_duration": "1.5 to 2 hours",
+  "start_point": "Imam Khomeini Square / former Toopkhaneh Square",
+  "end_point": "Naser Khosrow Street or Golestan Palace area",
+  "transportation_mode": "Walking",
+  "location_order": [
+    "loc_tehran_roozegare_no_toopkhaneh_square"
+  ],
+  "suggested_time_per_location": [
+    {
+      "location_id": "loc_tehran_roozegare_no_toopkhaneh_square",
+      "time": "20-30 minutes"
+    }
+  ],
+  "map_route_link": "https://www.google.com/maps/search/?api=1&query=Imam+Khomeini+Square+Tehran",
+  "practical_notes": [
+    "Best visited during the day.",
+    "The square is a busy urban area, so visitors should be careful with traffic.",
+    "The historical building shown in the film is not fully preserved, so the visit is more about historical comparison than seeing the exact same façade.",
+    "Nearby historical streets such as Naser Khosrow and Lalehzar can help visitors understand the old Tehran atmosphere."
+  ]
+}
+
+//Tehran Rozegar Noo grand hotel
+
+{
+  "id": "route_tehran_roozegare_no_lalehzar_grand_hotel",
+  "route_name_fa": "مسیر گرند هتل لاله‌زار در تهران روزگار نو",
+  "route_name_en": "Grand Hotel Lalehzar Route in Tehran Roozegare No",
+  "short_description": "A short cultural walking route in central Tehran focused on the Grand Hotel location from Tehran Roozegare No.",
+  "approximate_duration": "30–45 minutes",
+  "start_point": "Lalehzar Street",
+  "end_point": "Grand Hotel Tehran, Barbod Alley",
+  "transport_method": "Walking",
+  "locations_order": [
+    "loc_tehran_roozegare_no_grand_hotel_lalehzar"
+  ],
+  "suggested_time_per_location": [
+    {
+      "location_id": "loc_tehran_roozegare_no_grand_hotel_lalehzar",
+      "time": "10–15 minutes"
+    }
+  ],
+  "map_route_link": "https://www.google.com/maps/dir/Lalehzar+Street,+Tehran/Grand+Hotel,+Tehran",
+  "practical_notes": [
+    "The building is located in a dense historical area of central Tehran.",
+    "The exterior can be seen from the street.",
+    "Interior access may be limited because the building is historical.",
+    "Visitors can compare the present façade with the film still to understand how the film uses real urban memory."
+  ]
+}
+//Shabhaye Roshan Ferdowsi square
+
+
+[
+  {
+    "id": "route_shabhaye_roshan_ferdowsi_square",
+    "route_name_fa": "مسیر بازدید شب‌های روشن – میدان فردوسی",
+    "route_name_en": "Shabhaye Roshan Visit Route – Ferdowsi Square",
+    "short_description": "یک مسیر کوتاه شهری برای دیدن لوکیشن میدان فردوسی و مقایسه فضای واقعی آن با نمای فیلم.",
+    "estimated_duration": "30 to 45 minutes",
+    "start_point": "ایستگاه مترو فردوسی، تهران",
+    "end_point": "میدان فردوسی، تهران",
+    "transport_mode": "Metro + Walking",
+    "location_order": [
+      "loc_shabhaye_roshan_ferdowsi_square"
+    ],
+    "recommended_time_per_location": [
+      {
+        "location_id": "loc_shabhaye_roshan_ferdowsi_square",
+        "suggested_time": "20 to 30 minutes"
+      }
+    ],
+    "map_route_link": "https://www.google.com/maps/search/?api=1&query=Ferdowsi+Square+Tehran",
+    "practical_notes": [
+  "This route is suitable for a short urban visit around Ferdowsi Square.",
+  "Ferdowsi Square is a busy public space, so visitors should be careful with traffic and pedestrian crossings.",
+  "The best time for photography is during daylight, when the statue, surrounding streets, and urban atmosphere are clearly visible.",
+  "The location can be visited freely because it is an open public square.",
+  "This place helps visitors understand the central Tehran atmosphere shown in Shabhaye Roshan and compare the film image with the current city landscape."
+]
+  }
+]
+
+//Shabhaye Roshan Daneshkade Honar
+
+{
+  "id": "route_shabhaye_roshan_cinema_theater_faculty",
+  "route_name_fa": "مسیر بازدید شب‌های روشن: دانشکده سینما و تئاتر دانشگاه هنر تهران",
+  "route_name_en": "Shabhaye Roshan Visit Route – Cinema and Theater Faculty of Tehran Art University",
+  "short_description": "مسیر کوتاه بازدید از لوکیشن واقعی دانشکده سینما و تئاتر دانشگاه هنر تهران در فیلم شب‌های روشن و مقایسه فضای فعلی آن با نمای فیلم.",
+  "estimated_duration": "30 to 45 minutes",
+  "start_point": "Cinema and Theater Faculty of Tehran Art University",
+  "end_point": "Cinema and Theater Faculty of Tehran Art University",
+  "transport_mode": "Metro + Walking",
+  "location_order": [
+    "loc_shabhaye_roshan_cinema_theater_faculty"
+  ],
+  "recommended_time_per_location": [
+    {
+      "location_id": "loc_shabhaye_roshan_cinema_theater_faculty",
+      "suggested_time": "20 to 30 minutes"
+    }
+  ],
+  "map_route_link": "https://www.google.com/maps/place/Cinema+and+theater+faculty+of+Tehran+art+university/@35.7092035,51.4236592,17z/data=!4m6!3m5!1s0x3f8e017dd3a4f24d:0x5c51cca02719ad82!8m2!3d35.7092036!4d51.4285301!16s%2Fg%2F122hp88c",
+  "practical_notes": [
+  "This route is suitable for a short visit to the exterior of the Cinema and Theater Faculty building.",
+  "Because this is a university building, access to the interior may be limited.",
+  "The exterior façade is the best part for photography and comparison with the film still.",
+  "It is better to visit during daylight hours to see the architectural details and entrance clearly.",
+  "This location matches the intellectual, cultural, and urban atmosphere of Shabhaye Roshan."
+]
+}
+
+
+//Shabhaye Roshan Ferdowsi Hotel 
+
+[
+  {
+    "id": "route_shabhaye_roshan_ferdowsi_grand_hotel",
+    "route_name_fa": "مسیر هتل فردوسی در شب‌های روشن",
+    "route_name_en": "Ferdowsi Grand Hotel Route in White Nights",
+    "short_description": "A short urban route in central Tehran focused on the Ferdowsi Grand Hotel location from Shabhaye Roshan.",
+    "approximate_duration": "30–45 minutes",
+    "start_point": "Imam Khomeini Square",
+    "end_point": "Ferdowsi Grand Hotel",
+    "transport_method": "Walking",
+    "locations_order": [
+      "loc_shabhaye_roshan_ferdowsi_grand_hotel"
+    ],
+    "suggested_time_per_location": [
+      {
+        "location_id": "loc_shabhaye_roshan_ferdowsi_grand_hotel",
+        "time": "10–15 minutes"
+      }
+    ],
+    "map_route_link": "https://www.google.com/maps/dir/Imam+Khomeini+Square,+Tehran/Ferdowsi+Grand+Hotel,+Tehran",
+    "practical_notes": [
+      "The hotel exterior can be seen from the street.",
+      "Interior access depends on hotel rules and may require being a guest or asking permission.",
+      "The location is in central Tehran and is suitable for a short walking visit.",
+      "Visitors should compare the film still with the current hotel entrance and signage."
+    ]
+  }
+]
+
+// Shatranje Baad
+
+[
+  {
+    "id": "route_shatranj_baad_tehran_core",
+    "route_name_fa": "مسیر بازدید شطرنج باد در تهران",
+    "route_name_en": "Shatranj-e Baad Tehran Route",
+    "short_description": "A short cultural route focused on the historical mansion associated with the atmosphere of Shatranj-e Baad.",
+    "estimated_duration": "1 to 2 hours",
+    "start_point": "خیابان فردوسی / محدوده مرکزی تهران",
+    "end_point": "عمارت مشیرالدوله (خانه پیرنیا)",
+    "transportation_mode": "Walking + taxi / metro access",
+    "location_order": [
+      "loc_shatranj_baad_moshir_od_dowleh_mansion"
+    ],
+    "suggested_time_per_location": [
+      {
+        "location_id": "loc_shatranj_baad_moshir_od_dowleh_mansion",
+        "recommended_visit_time": "30 to 45 minutes"
+      }
+    ],
+    "map_link": "https://www.google.com/maps/search/?api=1&query=Moshir+od-Dowleh+Mansion+Tehran",
+    "practical_notes": [
+      "Best visited during daylight hours.",
+      "Because this is in central Tehran, traffic can be heavy.",
+      "Exterior observation is usually easier than interior access.",
+      "This route works well as a compact heritage stop inside central Tehran."
+    ]
+  }
+]
+
+//close up
+
+[
+  {
+    "id": "route_closeup_azgol",
+    "route_name_fa": "مسیر کلوزآپ در شمال تهران",
+    "route_name_en": "Close-Up Route in Northern Tehran",
+    "short_description": "A short route focused on the police/gendarmerie-related location connected to Close-Up in the Azgol, Mini City, and Shahrak-e Qaem area.",
+    "approximate_duration": "30–45 minutes",
+    "start_point": "Mini City / Shahrak-e Qaem area",
+    "end_point": "Police Station 164 Qaem",
+    "transport_method": "Walking or taxi",
+    "locations_order": [
+      "loc_closeup_police_164_qaem"
+    ],
+    "suggested_time_per_location": [
+      {
+        "location_id": "loc_closeup_police_164_qaem",
+        "time": "10–15 minutes"
+      }
+    ],
+    "map_route_link": "https://www.google.com/maps/search/?api=1&query=%DA%A9%D9%84%D8%A7%D9%86%D8%AA%D8%B1%DB%8C+164+%D9%82%D8%A7%D8%A6%D9%85+%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
+    "practical_notes": [
+      "This is an active police-related building, so visitors should only observe it from the outside.",
+      "Photography may not be appropriate because of the official nature of the place.",
+      "The location is best treated as a contextual urban stop, not as a tourist attraction.",
+      "The route is useful for understanding the realistic atmosphere of Close-Up and its connection to real Tehran locations."
+    ]
+  }
+]
+
+//Kamalolmolk Talar Ayene
+
+{
+  "id": "route_kamalolmolk_mirror_hall_golestan",
+  "route_name_fa": "مسیر کمال‌الملک: تالار آینه کاخ گلستان",
+  "route_name_en": "Kamalolmolk Route: Mirror Hall of Golestan Palace",
+  "short_description": "A museum-based route focused on the Mirror Hall, a key royal interior connected to Kamal-ol-Molk, Qajar court culture, and the visual atmosphere of the film.",
+  "estimated_duration": "1 to 2 hours",
+  "start_point": "Panzdah-e Khordad Metro Station or Golestan Palace entrance",
+  "end_point": "Mirror Hall, Golestan Palace",
+  "transportation_mode": "Metro + Walking",
+  "location_order": [
+    "loc_kamalolmolk_mirror_hall_golestan"
+  ],
+  "suggested_time_per_location": [
+    {
+      "location_id": "loc_kamalolmolk_mirror_hall_golestan",
+      "time": "45 to 60 minutes"
+    }
+  ],
+  "map_route_link": "https://www.google.com/maps/place/Mirror+Hall/@35.6797523,51.4205181,17z/data=!4m14!1m7!3m6!1s0x3f8e01f27917eb6b:0xe953925ee5058ce!2sGolestan+Palace!8m2!3d35.6797523!4d51.4205181!16zL20vMDF0ZzVs!3m5!1s0x3f8e019faa597dab:0x63b992960eb78ca0!8m2!3d35.6803413!4d51.4205793!16s%2Fg%2F11rjz89q0w",
+  "practical_notes": [
+    "Best visited during official Golestan Palace museum opening hours.",
+    "Visitors usually need a ticket to enter the palace complex.",
+    "Photography rules may be limited inside the Mirror Hall, so visitors should check the museum instructions before taking pictures.",
+    "The Mirror Hall is important because it connects the visual world of Kamalolmolk with Qajar royal culture and the painter's artistic memory.",
+    "Visitors can compare the film still with the hall's mirrors, chandeliers, carpets, and ceremonial interior details."
+  ]
+}
+
+//Kamalolmolk Shamsolemare
+
+//Kamalolmolk Shams-ol-Emareh
+{
+  "id": "route_kamalolmolk_shamsol_emareh_golestan",
+  "route_name_fa": "مسیر کمال‌الملک: شمس‌العماره کاخ گلستان",
+  "route_name_en": "Kamalolmolk Route: Shams-ol-Emareh at Golestan Palace",
+  "short_description": "A palace-based route focused on the exterior Qajar architecture of Shams-ol-Emareh, one of the most recognizable historical facades connected to the visual world of Kamalolmolk.",
+  "estimated_duration": "45 minutes to 1 hour",
+  "start_point": "Panzdah-e Khordad Metro Station or Golestan Palace entrance",
+  "end_point": "Shams-ol-Emareh, Golestan Palace",
+  "transportation_mode": "Metro + Walking",
+  "location_order": [
+    "loc_kamalolmolk_shamsol_emareh_golestan"
+  ],
+  "suggested_time_per_location": [
+    {
+      "location_id": "loc_kamalolmolk_shamsol_emareh_golestan",
+      "time": "30 to 45 minutes"
+    }
+  ],
+  "map_route_link": "https://www.google.com/maps/search/?api=1&query=Shams-ol-Emareh+Golestan+Palace+Tehran",
+  "practical_notes": [
+    "Best visited during official Golestan Palace museum opening hours.",
+    "Visitors usually need a ticket to enter the palace complex.",
+    "This location is useful for observing Qajar facade design, tilework, arches, balconies, and the monumental palace atmosphere.",
+    "Photography may be allowed in exterior areas, but visitors should still follow Golestan Palace rules.",
+    "The location can be combined with the Mirror Hall route because both are inside the same palace complex and both help explain the visual world of Kamalolmolk."
+  ]
+}
+
+//Kamalolmolk Emaratbadgir
+
+{
+  "id": "route_kamalolmolk_emarat_badgir",
+  "route_name_fa": "مسیر کمال‌الملک: عمارت بادگیر کاخ گلستان",
+  "route_name_en": "Kamalolmolk Route: Emarat-e Badgir at Golestan Palace",
+  "short_description": "A historical walking route focused on the royal courtyard atmosphere of Emarat-e Badgir inside the Golestan Palace complex.",
+  "estimated_duration": "45 minutes to 1 hour",
+  "start_point": "Panzdah-e Khordad Metro Station, Tehran",
+  "end_point": "Emarat-e Badgir, Golestan Palace, Tehran",
+  "transportation_mode": "Metro + Walking",
+  "location_order": [
+    "loc_kamalolmolk_emarat_badgir"
+  ],
+  "suggested_time_per_location": [
+    {
+      "location_id": "loc_kamalolmolk_emarat_badgir",
+      "time": "30-40 minutes"
+    }
+  ],
+  "map_route_link": "https://www.google.com/maps/search/?api=1&query=Emarat-e+Badgir+Golestan+Palace+Tehran",
+  "practical_notes": [
+    "Best visited during official Golestan Palace opening hours.",
+    "Visitors should expect ticketed entry because the building is inside a museum complex.",
+    "The courtyard, fountain, and tiled facade are the main visual features to observe and compare with the film still.",
+    "Morning or late afternoon light is usually better for photography and architectural observation."
+  ]
+}
+
+//Naseredinshah  Talar Ayene
+
+//Nasereddin Shah Actor-e Cinema Mirror Hall
+{
+  "id": "route_nasereddin_shah_mirror_hall_golestan",
+  "route_name_fa": "مسیر ناصرالدین‌شاه آکتور سینما: تالار آینه کاخ گلستان",
+  "route_name_en": "Nasereddin Shah Actor-e Cinema Route: Mirror Hall at Golestan Palace",
+  "short_description": "A historical palace route focused on the royal interior atmosphere of the Mirror Hall inside Golestan Palace.",
+  "estimated_duration": "45 minutes to 1 hour",
+  "start_point": "Panzdah-e Khordad Metro Station, Tehran",
+  "end_point": "Mirror Hall, Golestan Palace, Tehran",
+  "transportation_mode": "Metro + Walking",
+  "location_order": [
+    "loc_nasereddin_shah_mirror_hall_golestan"
+  ],
+  "suggested_time_per_location": [
+    {
+      "location_id": "loc_nasereddin_shah_mirror_hall_golestan",
+      "time": "30-40 minutes"
+    }
+  ],
+  "map_route_link": "https://www.google.com/maps/place/Mirror+Hall/@35.6803417,51.4158145,17z/data=!4m10!1m2!2m1!1sMirror+Hall+Golestan+Palace+Tehran!3m6!1s0x3f8e019faa597dab:0x63b992960eb78ca0!8m2!3d35.6803413!4d51.4205793!15sCiJNaXJyb3IgSGFsbCBHb2xlc3RhbiBQYWxhY2UgVGVocmFukgEXaGlzdG9yaWNhbF9wbGFjZV9tdXNldW3gAQA!16s%2Fg%2F11rjz89q0w?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D4",
+  "practical_notes": [
+    "Best visited during official Golestan Palace opening hours.",
+    "Visitors should expect ticketed entry because the hall is inside a museum complex.",
+    "The main elements to observe are the chandeliers, mirror work, high arches, and the royal interior atmosphere.",
+    "Photography rules may vary inside palace halls, so visitors should check the museum regulations before taking photos.",
+    "This location is useful for comparing the film still with the real Qajar ceremonial space."
+  ]
+}
+
+//Naseredinshah Khalvat karimkhani
+
+{
+  "id": "route_nasereddin_shah_khalvat_karimkhani",
+  "route_name_fa": "مسیر بازدید ناصرالدین‌شاه آکتور سینما: خلوت کریمخانی",
+  "route_name_en": "Nasereddin Shah Actor-e Cinema Visit Route: Khalvat-e Karimkhani",
+  "short_description": "A short historical visit route focused on the intimate royal atmosphere of Khalvat-e Karimkhani inside Golestan Palace.",
+  "estimated_duration": "45 minutes to 1 hour",
+  "start_point": "Panzdah-e Khordad Metro Station, Tehran",
+  "end_point": "Khalvat-e Karimkhani, Golestan Palace, Tehran",
+  "transportation_mode": "Metro + Walking",
+  "location_order": [
+    "loc_nasereddin_shah_khalvat_karimkhani"
+  ],
+  "suggested_time_per_location": [
+    {
+      "location_id": "loc_nasereddin_shah_khalvat_karimkhani",
+      "time": "25-35 minutes"
+    }
+  ],
+  "map_route_link": "https://www.google.com/maps/place/Khalvat-e+Karimkhani/@35.6791557,51.4216623,17z/data=!4m14!1m7!3m6!1s0x3f8e01937d4d5a0f:0xb74b860561f04e2a!2sEmarat-e+Badgir!8m2!3d35.6790715!4d51.421668!16s%2Fg%2F120n2vjw!3m5!1s0x3f8e01ed78e2f047:0xd62d63fab957f5a7!8m2!3d35.6802537!4d51.4199001!16s%2Fg%2F122fj999?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
+  "practical_notes": [
+    "Best visited during the official opening hours of Golestan Palace.",
+    "Visitors need to enter the palace complex, so museum access rules apply.",
+    "This location is especially useful for observing decorative tilework, royal architectural detail, and the enclosed atmosphere seen in the film.",
+    "Photography may be subject to site regulations, so visitors should check current museum rules.",
+    "Comparing the film still with the real location can help highlight how the film uses historical space to evoke royal memory and atmosphere."
+  ]
+}
+
+//Daeeijan Napelon  Khane aminolsoltan
+
+{
+  "id": "film_daeejan_napoleon",
+  "title_fa": "دایی‌جان ناپلئون",
+  "title_en": "My Uncle Napoleon",
+  "director": "Nasser Taghvai",
+  "year": 1976,
+  "short_description": "A classic Iranian television series based on Iraj Pezeshkzad's novel, centered on a large family household, satire, memory, and social relations in old Tehran.",
+  "poster": "images/films/daeejan-napoleon-poster.jpg",
+  "locations": [
+    "loc_daeejan_napoleon_ettehadieh_house"
+  ],
+  "facts_trivia": [
+    "The series was directed by Nasser Taghvai.",
+    "It is based on the famous novel by Iraj Pezeshkzad.",
+    "The house garden setting is one of the most recognizable visual elements of the series.",
+    "Ettehadieh House became popularly known as the house of Daee Jan Napoleon because of the series."
+  ]
+}
+
+//Asabani nistam
+
+{
+  "id": "route_asabani_nistam_university_of_tehran_gate",
+  "route_name_fa": "مسیر عصبانی نیستم: سردر دانشگاه تهران",
+  "route_name_en": "I'm Not Angry! Route: University of Tehran Main Gate",
+  "short_description": "A short urban route focused on the symbolic university entrance connected to the student-centered atmosphere of the film.",
+  "estimated_duration": "30 to 45 minutes",
+  "start_point": "Enghelab Square Metro Station, Tehran",
+  "end_point": "University of Tehran Main Entrance Gate, Enghelab Street, Tehran",
+  "transportation_mode": "Metro + Walking",
+  "location_order": [
+    "loc_asabani_nistam_university_of_tehran_gate"
+  ],
+  "suggested_time_per_location": [
+    {
+      "location_id": "loc_asabani_nistam_university_of_tehran_gate",
+      "time": "20-30 minutes"
+    }
+  ],
+  "map_route_link": "https://www.google.com/maps/search/?api=1&query=University+of+Tehran+Main+Entrance+Gate",
+  "practical_notes": [
+    "Best visited during the day because Enghelab Street is busy and the gate is easier to photograph in daylight.",
+    "Visitors should mainly observe the gate from the public sidewalk because campus access may be restricted.",
+    "The main visual elements to compare with the film still are the concrete arches, flagpoles, metal fence, and university atmosphere.",
+    "This location is important because it visually connects the film to student life, exclusion, and the social pressure experienced by the main character.",
+    "The surrounding area is busy, so visitors should be careful with traffic and pedestrian flow."
+  ]
+}

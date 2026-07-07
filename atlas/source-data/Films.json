@@ -1,0 +1,335 @@
+
+{
+  "id": "film_banoo_1991",
+  "title_fa": "بانو",
+  "title_en": "Banoo",
+  "director": "Dariush Mehrjui",
+  "year": 1991,
+  "short_description": "A psychological and social drama about a lonely woman who stays in a large old house after her husband leaves her. The house becomes the emotional and symbolic center of the film.",
+  "poster_or_main_image": "images/films/banoo/poster.jpg",
+  "related_locations": [
+    "loc_banoo_tehran_house"
+  ],
+  "facts_trivia": [
+    "The house is one of the most important visual elements of the film.",
+    "The architecture of the house helps show loneliness, isolation, and emotional emptiness.",
+    "The snowy atmosphere in the scenes makes the location feel colder, quieter, and more dramatic.",
+    "The contrast between the large house and the lonely main character is central to the meaning of the film.",
+    "The location works not only as a background, but almost like a character in the story."
+  ]
+}
+
+
+{
+  "id": "film_tehran_roozegare_no",
+  "title_fa": "تهران روزگار نو",
+  "title_en": "Once Upon a Time in Tehran",
+  "director": "علی حاتمی",
+  "year": 1999,
+  "short_description": "A historical film connected to the visual world of old Tehran, showing the city through reconstructed urban spaces, period costumes, old vehicles, and nostalgic city scenes.",
+  "poster_or_main_image": "images/films/tehran_roozegare_no/poster.jpg",
+  "related_locations": [
+    "loc_tehran_roozegare_no_toopkhaneh_square"
+  ],
+  "facts_trivia": [
+    "The film presents Tehran not only as a background, but as an important historical character.",
+    "Toopkhaneh Square is used as a visual symbol of old Tehran.",
+    "The film’s atmosphere depends strongly on historical architecture, costumes, and public urban spaces."
+  ],
+  "sources": [
+    "Historical information about Toopkhaneh Square / Imam Khomeini Square",
+    "Historical references about Tehran Municipality Building / Baladieh",
+    "Visual comparison with the film still"
+  ]
+}
+
+//Tehran Rozegar Noo grand hotel
+
+{
+  "id": "film_tehran_roozegare_no",
+  "title_fa": "تهران روزگار نو",
+  "title_en": "Tehran Roozegare No",
+  "director": "Ali Hatami",
+  "year": 1999,
+  "short_description": "A historical and nostalgic representation of Tehran, focusing on the city’s older urban identity, architecture, and social atmosphere.",
+  "poster_image": "images/films/tehran-roozegare-no/poster.jpg",
+  "related_locations": [
+    "loc_tehran_roozegare_no_grand_hotel_lalehzar"
+  ],
+  "facts_trivia": [
+    "The film uses historical urban spaces to recreate the feeling of old Tehran.",
+    "Lalehzar is one of the key symbolic areas for representing modern urban culture in Tehran.",
+    "Grand Hotel helps connect the film to memories of old cinemas, theatres, hotels, and public life.",
+    "The location works as both a real place and a visual symbol of Tehran’s cultural history."
+  ]
+}
+
+//Shabhaye Roshan Ferdowsi square
+
+
+[
+  {
+    "id": "film_shabhaye_roshan_2002",
+    "title_fa": "شب‌های روشن",
+    "title_en": "Shabhaye Roshan",
+    "director": "فرزاد مؤتمن",
+    "year": 2002,
+    "brief_description": "یک درام شهری و شاعرانه که فضای تهران، تنهایی، گفت‌وگو و حس سرگردانی شبانه را در بستر شهر بازنمایی می‌کند.",
+    "poster": "images/films/shabhaye-roshan/poster.jpg",
+    "main_image": "images/films/shabhaye-roshan/main.jpg",
+    "related_locations": [
+      "loc_shabhaye_roshan_ferdowsi_square"
+    ],
+    "facts_trivia": [
+      "این فیلم به خاطر فضای ادبی، عاشقانه و شهری‌اش شناخته می‌شود.",
+      "فضای تهران در فیلم نقش مهمی در شکل‌دادن به حال‌وهوای داستان دارد.",
+      "لوکیشن‌های شهری فیلم به حس تنهایی، مکث و پرسه‌زنی شبانه کمک می‌کنند.",
+      "میدان فردوسی به دلیل بار فرهنگی و هویت ادبی‌اش با فضای فیلم هم‌خوانی دارد."
+    ]
+  }
+]
+
+//Shabhaye Roshan Daneshkade Honar
+
+{
+  "id": "film_shabhaye_roshan",
+  "title_fa": "شب‌های روشن",
+  "title_en": "Shabhaye Roshan",
+  "director": "Farzad Motamen",
+  "year": 2003,
+  "short_description": "A poetic urban drama set in Tehran, focusing on loneliness, literature, emotional connection, and night walks through the city.",
+  "poster_image": "images/films/shabhaye-roshan/poster.jpg",
+  "related_locations": [
+    "loc_shabhaye_roshan_ferdowsi_square",
+    "loc_shabhaye_roshan_cinema_theater_faculty",
+    "loc_shabhaye_roshan_ferdowsi_grand_hotel",
+    "loc_shabhaye_roshan_zamineh_bookstore"
+  ],
+  "facts_trivia": [
+    "The film uses real urban spaces in Tehran to create a poetic and melancholic city atmosphere.",
+    "Many locations are connected to culture, literature, education, and walking in the city.",
+    "The Cinema and Theater Faculty of Tehran Art University strengthens the intellectual atmosphere of the film.",
+    "The use of real Tehran locations helps the viewer experience the city as part of the story."
+  ]
+}
+
+//Shabhaye Roshan Ferdowsi Hotel 
+
+[
+  {
+    "id": "film_shabhaye_roshan",
+    "title_fa": "شب‌های روشن",
+    "title_en": "White Nights",
+    "director": "Farzad Motamen",
+    "year": 2003,
+    "short_description": "A romantic and literary Iranian film set in Tehran, following the emotional and intellectual connection between two lonely characters.",
+    "poster_image": "images/films/shabhaye-roshan/poster.jpg",
+    "related_locations": [
+      "loc_shabhaye_roshan_ferdowsi_grand_hotel"
+    ],
+    "facts_trivia": [
+      "The film is strongly connected to walking, books, night, and urban loneliness.",
+      "Tehran is not only a background in the film; it becomes part of the emotional atmosphere.",
+      "The Ferdowsi Grand Hotel scene connects the film to central Tehran and its historical urban identity.",
+      "The use of real urban locations makes the film feel intimate and believable."
+    ]
+  }
+]
+
+
+// Shatranje Baad
+[
+  {
+    "id": "film_shatranj_baad",
+    "title_fa": "شطرنج باد",
+    "title_en": "Chess of the Wind",
+    "director": "محمدرضا اصلانی",
+    "year": 1976,
+    "short_description": "A stylized Iranian period drama centered on inheritance, power, decay, and tension inside an aristocratic house.",
+    "poster_or_main_image": "images/films/shatranj-baad/poster.jpg",
+    "related_locations": [
+      "loc_shatranj_baad_moshir_od_dowleh_mansion"
+    ],
+    "facts_trivia": [
+      "The film is one of the visually distinctive works of Iranian cinema.",
+      "Its atmosphere depends heavily on architecture, interiors, courtyards, and the feeling of enclosed historical space.",
+      "The use of a real historical mansion strengthens the film’s sense of period and class tension."
+    ]
+  }
+]
+
+//close up
+
+[
+  {
+    "id": "film_closeup",
+    "title_fa": "کلوزآپ",
+    "title_en": "Close-Up",
+    "director": "Abbas Kiarostami",
+    "year": 1990,
+    "short_description": "A semi-documentary Iranian film about identity, cinema, and reality, based on the real story of a man who pretended to be filmmaker Mohsen Makhmalbaf.",
+    "poster_image": "images/films/closeup/poster.jpg",
+    "related_locations": [
+      "loc_closeup_police_164_qaem"
+    ],
+    "facts_trivia": [
+      "Close-Up combines documentary and fiction techniques.",
+      "The film is based on a real legal case.",
+      "Many people in the film play themselves.",
+      "The police/gendarmerie location helps create the realistic and documentary feeling of the film."
+    ]
+  }
+]
+
+//Kamalolmolk Talar Ayene
+
+{
+  "id": "film_kamalolmolk",
+  "title_fa": "کمال‌الملک",
+  "title_en": "Kamalolmolk",
+  "director": "Ali Hatami",
+  "year": 1984,
+  "short_description": "A historical biographical drama about the life of Iranian painter Kamal-ol-Molk and his relationship with the Qajar court, art, power, and political change.",
+  "poster": "images/films/kamalolmolk_poster.jpg",
+  "locations": [
+    "loc_kamalolmolk_mirror_hall_golestan"
+  ],
+  "facts_trivia": [
+    "The film was directed by Ali Hatami.",
+    "It portrays the life of Kamal-ol-Molk and his connection to the Qajar court.",
+    "The Mirror Hall is an important symbolic location because it connects the painter, the palace, and Qajar visual culture.",
+    "The film uses royal interiors to show the relationship between art and political power."
+  ]
+}
+
+
+//Kamalolmolk Shamsolemare
+
+{
+  "id": "film_kamalolmolk",
+  "title_fa": "کمال‌الملک",
+  "title_en": "Kamalolmolk",
+  "director": "Ali Hatami",
+  "year": 1984,
+  "short_description": "A historical biographical drama about the life of Iranian painter Kamal-ol-Molk and his relationship with the Qajar court, art, power, and political change.",
+  "poster": "images/films/kamalolmolk_poster.jpg",
+  "locations": [
+    "loc_kamalolmolk_mirror_hall_golestan",
+    "loc_kamalolmolk_shamsol_emareh_golestan"
+  ],
+  "facts_trivia": [
+    "The film was directed by Ali Hatami.",
+    "It portrays the life of Kamal-ol-Molk and his connection to the Qajar court.",
+    "Golestan Palace is strongly connected to the Qajar royal world represented in the film.",
+    "The Mirror Hall connects directly to Kamal-ol-Molk's artistic memory, while Shams-ol-Emareh represents the monumental exterior image of the Qajar court.",
+    "The film uses royal interiors and palace facades to show the relationship between art, monarchy, and historical memory."
+  ]
+}
+
+//Kamalolmolk Emaratbadgir
+
+{
+  "id": "film_kamalolmolk",
+  "title_fa": "کمال‌الملک",
+  "title_en": "Kamalolmolk",
+  "director": "Ali Hatami",
+  "year": 1984,
+  "short_description": "A historical biographical film about the life of the painter Kamal-ol-Molk and his connection to the Qajar court.",
+  "poster": "images/films/kamalolmolk_poster.jpg",
+  "locations": [
+    "loc_kamalolmolk_mirror_hall_golestan",
+    "loc_kamalolmolk_shamsol_emareh_golestan",
+    "loc_kamalolmolk_emarat_badgir"
+  ],
+  "facts_trivia": [
+    "The film was directed by Ali Hatami.",
+    "It focuses on the life of Kamal-ol-Molk in relation to art, monarchy, and historical change.",
+    "Several visually important scenes are associated with Qajar architecture and palace spaces in Tehran.",
+    "Golestan Palace is a highly suitable real-world location for representing the courtly and historical setting of the film."
+  ]
+}
+
+//Naseredinshah  Talar Ayene
+
+{
+  "id": "film_nasereddin_shah_actor_cinema",
+  "title_fa": "ناصرالدین‌شاه آکتور سینما",
+  "title_en": "Once Upon a Time, Cinema",
+  "director": "Mohsen Makhmalbaf",
+  "year": 1992,
+  "short_description": "A historical and satirical Iranian film in which Nasereddin Shah encounters cinema and becomes fascinated by the world of moving images.",
+  "poster": "images/films/nasereddin-shah-actor-cinema-poster.jpg",
+  "locations": [
+    "loc_nasereddin_shah_mirror_hall_golestan"
+  ],
+  "facts_trivia": [
+    "The film combines Iranian history, cinema, fantasy, and satire.",
+    "Nasereddin Shah is shown as a royal figure who becomes fascinated by cinema.",
+    "The Mirror Hall supports the film's Qajar court atmosphere.",
+    "The palace interior creates a strong visual link between monarchy, performance, and spectacle."
+  ]
+}
+
+//Naseredinshah Khalvat karimkhani
+
+{
+  "id": "film_nasereddin_shah_actor_cinema",
+  "title_fa": "ناصرالدین‌شاه آکتور سینما",
+  "title_en": "Once Upon a Time, Cinema",
+  "director": "Mohsen Makhmalbaf",
+  "year": 1992,
+  "short_description": "A historical and satirical Iranian film that reimagines the Qajar world and Nasereddin Shah’s encounter with the spectacle of cinema.",
+  "poster": "images/films/nasereddin-shah-actor-cinema-poster.jpg",
+  "locations": [
+    "loc_nasereddin_shah_mirror_hall_golestan",
+    "loc_nasereddin_shah_khalvat_karimkhani"
+  ],
+  "facts_trivia": [
+    "The film blends history, fantasy, satire, and cinematic imagination.",
+    "It uses royal and historical settings to create the visual world of Qajar Iran.",
+    "Golestan Palace spaces are especially suitable for the film’s themes of monarchy, spectacle, and memory.",
+    "The contrast between grand halls and more intimate palace spaces helps enrich the film’s visual storytelling."
+  ]
+}
+
+//Daeeijan Napelon  Khane aminolsoltan
+
+{
+  "id": "film_daeejan_napoleon",
+  "title_fa": "دایی‌جان ناپلئون",
+  "title_en": "My Uncle Napoleon",
+  "director": "Nasser Taghvai",
+  "year": 1976,
+  "short_description": "A classic Iranian television series based on Iraj Pezeshkzad's novel, centered on a large family household, satire, memory, and social relations in old Tehran.",
+  "poster": "images/films/daeejan-napoleon-poster.jpg",
+  "locations": [
+    "loc_daeejan_napoleon_ettehadieh_house"
+  ],
+  "facts_trivia": [
+    "The series was directed by Nasser Taghvai.",
+    "It is based on the famous novel by Iraj Pezeshkzad.",
+    "The house garden setting is one of the most recognizable visual elements of the series.",
+    "Ettehadieh House became popularly known as the house of Daee Jan Napoleon because of the series."
+  ]
+}
+
+//Asabani nistam
+
+{
+  "id": "film_asabani_nistam",
+  "title_fa": "عصبانی نیستم!",
+  "title_en": "I'm Not Angry!",
+  "director": "Reza Dormishian",
+  "year": 2014,
+  "short_description": "A contemporary Iranian drama about Navid, a starred and expelled university student, who struggles with social pressure, anger, love, and survival in Tehran.",
+  "poster": "images/films/asabani-nistam-poster.jpg",
+  "locations": [
+    "loc_asabani_nistam_university_of_tehran_gate"
+  ],
+  "facts_trivia": [
+    "The film was written and directed by Reza Dormishian.",
+    "It stars Navid Mohammadzadeh and Baran Kosari.",
+    "The story focuses on a university student who has been expelled because of political and social pressures.",
+    "The university gate location visually connects the film to student life, exclusion, and the social atmosphere of Tehran."
+  ]
+}
